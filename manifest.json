@@ -1,10 +1,10 @@
 {
-  "name": "Meu Salão · Gestão",
-  "short_name": "Meu Salão",
-  "start_url": "/Adriele-Souza/gestao.html",
-  "scope": "/Adriele-Souza/",
+  "name": "Espaço Adriele Souza · Gestão",
+  "short_name": "Adriele Souza",
+  "start_url": "gestao.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#2a1520",
   "theme_color": "#2a1520",
-  "icons": [{ "src": "/Adriele-Souza/logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+  "icons": [{ "src": "logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
 }
